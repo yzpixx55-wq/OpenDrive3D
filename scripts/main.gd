@@ -41,10 +41,10 @@ func _make_world() -> void:
     var rng := RandomNumberGenerator.new()
     rng.seed = 7241
 
-    for side in [-1, 1]:
+    for side: int in [-1, 1]:
         for i in range(12):
             var z := -100.0 + i * 18.0
-            var x := side * rng.randf_range(18.0, 34.0)
+            var x: float = float(side) * rng.randf_range(18.0, 34.0)
             var h := rng.randf_range(7.0, 22.0)
             var w := rng.randf_range(9.0, 15.0)
             var d := rng.randf_range(10.0, 16.0)
